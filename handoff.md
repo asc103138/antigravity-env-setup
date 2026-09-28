@@ -12,13 +12,20 @@
   - 於全域技能清單 `antigravity-lazy-packs` 登記第 19 號技能。
 - **專案本地文件新增**：
   - 建立 `10-進階文件處理工具包.md`，並更新專案索引。
+- **Antigravity 2.0 繁中套件部署與設定**：
+  - 下載 `workkkkkkez00m/antigravity2.0-zh-tw` 繁體中文本地化套件。
+  - 完成 Node.js 依賴安裝（`npm install` 取得本地 `@electron/asar` CLI）。
+  - 安全備份官方原始 `app.asar` 至 `app.asar.bak`。
+  - 成功執行 ASAR 解包與繁中台灣用語字典注入（包含 preload.js、系統選單 menu.js、工作列 tray.js 與 loadingOverlay.js）。
+  - 新增 `11-Antigravity繁中套件設定.md` 文件與設定指引，支援 `--no-kill` 熱注入模式。
 
 ## 2. 目前版本控制狀態
 - 已提交：
   - `chore: 初始化專案結構與 Antigravity 規則設定`
   - `feat: 新增進階文件處理工具包指南與 macOS 適性配置`
-- 尚有專案既有教學指南（`00-` 至 `09-`）處於 Untracked 狀態，可依需求隨時納入追蹤。
+- 本次新增待提交項目：
+  - `11-Antigravity繁中套件設定.md`、`AGENTS.md`、`README.md`、`.gitignore`、`antigravity2.0-zh-tw/`
 
 ## 3. 下一步建議事項
-- 日後若需在任一專案調用進階文件處理，可直接輸入自然語言（如「抽 PDF 表格」、「分析成績大表」）或指令 `/antigravity-advanced-doc-toolkit`。
-- 測試或驗證本機 Python 3.12 虛擬環境中各套件之隨選載入狀況。
+- 手動重啟 Antigravity 2.0（按下 `Cmd + Q` 後重新開啟）即可正式使用繁體中文介面。
+- 若未來官方發布更新覆蓋介面，可直接進入 `antigravity2.0-zh-tw` 重新執行 `node localization_engine.js --no-kill`。

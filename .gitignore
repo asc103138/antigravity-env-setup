@@ -36,3 +36,9 @@ build/
 htmlcov/
 temp/
 tmp/
+_temp_asar/
+*.asar
+*.bak
+
+# External Tool Repos
+antigravity2.0-zh-tw/
